@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Homenaje profesional a Ramón Matías Mella - Prócer Dominicano">
+    <title>Mella: El Estratega de la Libertad | Web Oficial Educativa</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="trabuco-icon"></div>
+            <h2>"Dios, Patria y Libertad"</h2>
+            <div class="progress-bar-load"><div id="load-fill"></div></div>
+        </div>
+    </div>
+
+    <nav id="main-nav">
+        <div class="nav-wrapper">
+            <a href="#" class="brand">MATÍAS <span>MELLA</span></a>
+            <ul class="menu">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#biografia">Biografía</a></li>
+                <li><a href="#galeria">Legado Visual</a></li>
+                <li><a href="#linea-tiempo">Cronología</a></li>
+                <li><a href="#mini-juego">Desafío</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <h3 class="reveal">25 de Febrero de 1816</h3>
+            <h1 class="reveal">RAMÓN MATÍAS MELLA</h1>
+            <p class="reveal">El estruendo que despertó a una nación. Militar, político y Padre de la Patria.</p>
+            <div class="hero-actions reveal">
+                <button class="btn-gold" onclick="scrollToId('biografia')">Explorar Historia</button>
+                <button class="btn-outline" onclick="scrollToId('mini-juego')">Ver el Trabucazo</button>
+            </div>
+        </div>
+        <div class="scroll-down"></div>
+    </section>
+
+    <section id="biografia" class="section">
+        <div class="container">
+            <div class="section-title">
+                <span>01</span>
+                <h2>Vida y Obra</h2>
+            </div>
+            <div class="bio-wrapper">
+                <div class="bio-image-side">
+                    <img src="Ramon_Matias_Mella.jpg.webp" alt="Retrato de Mella">
+                    <div class="caption">Retrato oficial - Archivo General de la Nación</div>
+                </div>
+                <div class="bio-text-side">
+                    <h3>El Estratega de la Trinitaria</h3>
+                    <p>Ramón Matías Mella Castillo no fue solo un hombre de armas; fue el cerebro logístico detrás del movimiento independentista dominicano. Su unión a la sociedad secreta <strong>La Trinitaria</strong> en 1838 marcó el inicio de un compromiso inquebrantable.</p>
+                    <p>Su papel fue fundamental cuando Juan Pablo Duarte se encontraba en el exilio. Mella, con su pragmatismo militar, logró alianzas clave y organizó a los grupos insurgentes en Santo Domingo.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h4>1844</h4>
+                            <p>Año del Trabucazo</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>1863</h4>
+                            <p>Guerra Restauradora</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>48</h4>
+                            <p>Años de Vida Heroica</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="linea-tiempo" class="section-dark">
+        <div class="container">
+            <div class="section-title white">
+                <span>02</span>
+                <h2>Hitos Históricos</h2>
+            </div>
+            <div class="timeline">
+                <div class="t-container left">
+                    <div class="t-content">
+                        <h3>1816</h3>
+                        <p>Nace en Santo Domingo bajo la ocupación española, hijo de Antonio Mella y Francisca Castillo.</p>
+                    </div>
+                </div>
+                <div class="t-container right">
+                    <div class="t-content">
+                        <h3>1838</h3>
+                        <p>Se integra a La Trinitaria. Comienza su labor diplomática y de reclutamiento para la causa.</p>
+                    </div>
+                </div>
+                <div class="t-container left">
+                    <div class="t-content">
+                        <h3>1844</h3>
+                        <p>27 de febrero: El disparo del trabuco en la Puerta del Conde proclama la Independencia Nacional.</p>
+                    </div>
+                </div>
+                <div class="t-container right">
+                    <div class="t-content">
+                        <h3>1864</h3>
+                        <p>Fallece en Santiago, solicitando ser enterrado envuelto en la bandera nacional que él ayudó a crear.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mini-juego" class="section">
+        <div class="container">
+            <div class="section-title">
+                <span>03</span>
+                <h2>Desafío Histórico</h2>
+            </div>
+            <div class="game-card">
+                <div id="game-info">
+                    <h3>El Momento del Trabuco</h3>
+                    <p>Instrucciones: Haz clic en el momento justo cuando el cursor pase por la zona blanca de la bandera para disparar la señal de libertad.</p>
+                    <div class="score-display">Puntaje: <span id="score">0</span></div>
+                </div>
+                <div class="game-viewport">
+                    <div id="target-strip">
+                        <div id="victory-zone"></div>
+                        <div id="game-pointer"></div>
+                    </div>
+                    <canvas id="fireworks-canvas"></canvas>
+                </div>
+                <button id="shoot-btn">¡DISPARAR AHORA!</button>
+                <div id="game-feedback"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="section-gray">
+        <div class="container">
+            <div class="section-title">
+                <span>04</span>
+                <h2>Galería de la Patria</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="bandera.jpg" alt="Bandera">
+                    <div class="g-overlay"><h4>Símbolo Nacional</h4></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="trabuco.jpg" alt="Antigüedad">
+                    <div class="g-overlay"><h4>El Trabuco</h4></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="fortaleza.jpg" alt="Fortaleza">
+                    <div class="g-overlay"><h4>Baluarte del Conde</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div class="footer-top">
+            <div class="f-col">
+                <h3>MELLA 2026</h3>
+                <p>Preservando el honor y la historia dominicana a través de la tecnología digital.</p>
+            </div>
+            <div class="f-col">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Volver arriba</a></li>
+                    <li><a href="#biografia">Historia Completa</a></li>
+                    <li><a href="#mini-juego">Zona de Juegos</a></li>
+                </ul>
+            </div>
+            <div class="f-col">
+                <h4>Newsletter</h4>
+                <div class="f-input">
+                    <input type="email" placeholder="Tu correo...">
+                    <button>Unirse</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Proyecto Educativo - Prohibida su reproducción sin fines históricos.</p>
+        </div>
+    </footer>
+
+    <div id="scroll-top" onclick="scrollToId('inicio')">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
